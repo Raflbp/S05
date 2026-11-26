@@ -8,7 +8,7 @@
 
 ## 🔗 Links Rápidos do Projeto
 
-* 🌐 **Interface Publicada (Demo Interativa):** [Acessar no GitHub Pages / CodePen](https://github.com/Raflbp/S05.git)
+* 🌐 **Interface Publicada (Demo Interativa):** [Acessar no GitHub Pages / CodePen](https://raflbp.github.io/S05/)
 * 🎨 **Wireframes e Fluxo de Telas:** [Visualizar Wireframe.pdf](./Wireframe.pdf)
 
 ---
