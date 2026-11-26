@@ -4,9 +4,6 @@ import { DoorOpen } from "lucide-react";
 import Screen from "../components/Screen";
 import ReturnHome from "../components/ReturnHome";
 import { hojeISO } from "../utils/datas";
-import Request from "./pages/request";
-
-<Route path="/request" element={<Request />} />
 
 const campo =
   "h-11.5 w-full rounded-xl border border-slate-200 bg-white px-3.5 text-[14.5px] text-slate-900 outline-none focus:border-blue-600";
