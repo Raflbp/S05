@@ -9,7 +9,7 @@ const ReturnHome = () => {
       type="button"
       onClick={() => navigate("/")}
       aria-label="Voltar para a página inicial"
-      className="w-10 h-10 rounded-xl bg-slate-900 border border-slate-800 hover:bg-slate-800 hover:border-slate-700 text-slate-300 hover:text-white flex items-center justify-center transition cursor-pointer"
+      className="flex h-10 w-10 cursor-pointer items-center justify-center rounded-xl bg-slate-100 text-slate-700 transition hover:bg-slate-200"
     >
       <ArrowLeft size={20} />
     </button>
