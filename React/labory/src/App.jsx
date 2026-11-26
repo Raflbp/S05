@@ -6,7 +6,6 @@ import Confirmed from "./pages/Confirmed";
 
 const App = () => {
   return (
-    <HashRouter>
     <Routes>
       <Route path="/" element={<Home />} />
       <Route path="/request" element={<Request />} />
@@ -14,7 +13,6 @@ const App = () => {
       <Route path="/confirmada" element={<Confirmed />} />
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
-    </HashRouter>
   );
 };
 
